@@ -1,5 +1,7 @@
 # **📋 Çok Kullanıcılı Görev Yönetim Uygulaması**
 
+[Proje sayfası](https://blacksidemre.github.io/projects/cok-kullanicili-gorev-sistemi/) · [Gradio kaynak kodu](app.py)
+
 Bu proje, birden fazla kullanıcının kendi görevlerini ekleyebildiği, düzenleyebildiği, tamamlayabildiği ve silebildiği basit bir görev yönetim uygulamasıdır.
 Arayüz Gradio ile geliştirilmiştir ve her kullanıcıya ait görevler yerel JSON dosyalarında saklanır.
 
